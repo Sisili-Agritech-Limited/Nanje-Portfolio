@@ -409,6 +409,10 @@
   .footer-bottom a { font-size: 0.72rem; color: rgba(255,255,255,0.35); text-decoration: none; font-family: 'DM Mono', monospace; letter-spacing: 0.06em; transition: color 0.2s; }
   .footer-bottom a:hover { color: var(--amber-lt); }
   @media (max-width: 700px) { .footer-grid { grid-template-columns: 1fr; gap: 1.8rem; } .footer-bottom { justify-content: center; text-align: center; } }
+  .footer-credit { margin-top: 4px; font-size: 0.68rem; color: rgba(255,255,255,0.5); font-family: 'DM Mono', monospace; }
+  .footer-credit a { display: inline-block; padding: 14px 10px; margin: 0 -10px; color: var(--amber-lt); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 700px) { .footer-credit { text-align: center; } }
+  @media print { .footer-credit { display: none; } }
 
   /* ANIMATIONS */
   .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.65s ease, transform 0.65s ease; }
